@@ -1,0 +1,15 @@
+<launch>
+
+  <group ns="robot1">
+
+    <node pkg="fsm_robot" type="sensor_node" name="sensor" output="screen"/>
+
+    <node pkg="fsm_robot" type="fsm_node" name="fsm" output="screen">
+      <param name="safe_distance" value="1.2"/>
+    </node>
+
+    <node pkg="fsm_robot" type="motion_node" name="motion" output="screen"/>
+
+  </group>
+
+</launch>

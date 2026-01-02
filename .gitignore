@@ -1,0 +1,26 @@
+# ROS build artifacts
+build/
+devel/
+install/
+
+# Logs
+*.log
+*.bag
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+
+# Backup files
+*~
